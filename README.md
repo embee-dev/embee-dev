@@ -16,4 +16,4 @@ I use this profile to share selected frontend projects, practical experiments, a
 ## Selected Projects
 
 - **[pdf-merger](https://github.com/embee-dev/pdf-merger)**: A minimal PDF merger app I built to experiment with NPM build processes and to help me merge large numbers of PDF documents.
-- **ctf-writeups** *(work in progress)*: A repository of writeups for CTF challenges I’ve completed as part of my Cyber Security learning journey.
+- **[ctf-writeups](https://github.com/embee-dev/ctf-writeups/)**: A repository of writeups for CTF challenges I’ve completed as part of my Cyber Security learning journey.
